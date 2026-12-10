@@ -9,7 +9,7 @@
 
 <br/>
 
-### Tech Stack
+### 01 / Tech Stack
 
 **Backend**  
 <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -32,7 +32,7 @@
 
 <br/>
 
-###  Featured Project
+02 / Featured Project
 
 | 프로젝트 | 핵심 구현 및 고도화 | 주요 스택 |
 | :--- | :--- | :--- |
@@ -40,7 +40,7 @@
 
 <br/>
 
-###  GitHub Stats
+### 03 / GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RK0918&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="165" />
