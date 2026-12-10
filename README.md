@@ -9,7 +9,7 @@
 
 <br/>
 
-###  Tech Stack
+### Tech Stack
 
 **Backend**  
 <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
