@@ -1,8 +1,8 @@
-<h2 align="center">안녕하세요, 백엔드 개발자 RK0918입니다 ☁️</h2>
+<h2 align="center">안녕하세요, 백엔드 개발자가 되기 위해 노력하는 RK0918입니다 </h2>
 
 <p align="center">
   <b>Java · Spring Boot · JPA · AWS · Docker CI/CD</b> 기반으로<br />
-  안전하고 유지보수하기 좋은 웹 서비스와 무중단 배포 인프라를 직접 설계·운영합니다.
+  안전하고 유지보수하기 좋은 웹 서비스와 무중단 배포 인프라를 설계하고 구축합니다
 </p>
 
 <p align="center">
